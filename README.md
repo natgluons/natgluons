@@ -23,14 +23,14 @@
 Full Name: Kristy Natasha Yohanes
 Profession: AI/ML Engineer & Data Scientist
 Education: MSc CompSci, Imperial College London
-Location: Indonesia
-Preferred Work Arrangement: Fully Remote
+Base Location: Indonesia
+Work Preference: Fully Remote
 Interests: AI, Game Dev, Simulation & Technology
 ```
 
 I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing.
 
-I also enjoy experimenting with game development, electronics, 3D modelling, and combining AI with simulations and interactive applications.
+I also enjoy experimenting with game development, electronics, 3D modelling, and combining AI with simulations and interactive applications! :3
 
 ---
 
@@ -151,7 +151,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square" />
       <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" />
       <img src="https://img.shields.io/badge/GNN-8B5CF6?style=flat-square" />
-      <p>Machine learning systems, generative AI, recommendation systems, and graph neural networks.</p>
+      <p>Machine learning systems, generative AI, recommendation systems, and graph neural networks.</p>&thinsp;
     </td>
     <td width="50%" valign="top">
       <h3>Data Science & Analytics</h3>
@@ -159,7 +159,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <img src="https://img.shields.io/badge/Fraud_Detection-0EA5E9?style=flat-square" />
       <img src="https://img.shields.io/badge/AML-0EA5E9?style=flat-square" />
       <img src="https://img.shields.io/badge/Risk-0EA5E9?style=flat-square" />
-      <p>Data modelling, fintech analytics, fraud detection, risk, governance, and anti-money laundering.</p>
+      <p>Data modelling, fintech analytics, fraud detection, risk, governance, and anti-money laundering.</p>&thinsp;
     </td>
   </tr>
   <tr>
@@ -168,7 +168,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <img src="https://img.shields.io/badge/Geospatial-14B8A6?style=flat-square" />
       <img src="https://img.shields.io/badge/Planetary_Science-14B8A6?style=flat-square" />
       <img src="https://img.shields.io/badge/Simulation-14B8A6?style=flat-square" />
-      <p>Geospatial and planetary data modelling, computational research, and scientific simulations.</p>
+      <p>Geospatial and planetary data modelling, computational research, and scientific simulations.</p>&thinsp;
     </td>
     <td width="50%" valign="top">
       <h3>Technology & Development</h3>
@@ -176,7 +176,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <img src="https://img.shields.io/badge/IoT-F59E0B?style=flat-square" />
       <img src="https://img.shields.io/badge/Game_Dev-F59E0B?style=flat-square" />
       <img src="https://img.shields.io/badge/3D_Modelling-F59E0B?style=flat-square" />
-      <p>Personal interests in application development, hardware prototyping, mini games, and interactive experiences.</p>
+      <p>Personal interests in application development, hardware prototyping, mini games, and interactive experiences.</p>&thinsp;
     </td>
   </tr>
 </table>
@@ -193,20 +193,21 @@ A collection of my AI/ML, data science, software development, and personal exper
   </tr>
   <tr>
     <td valign="top">
-      <b>Master's Degree</b><br>
-      Imperial College London<br><br>
-      <img src="https://img.shields.io/badge/MSc_CompSci-8B5CF6?style=flat-square" />
+      <b>Master's Degree, CompSci</b><br>
+      Imperial College London<br>
+      &thinsp;
+      <!-- <img src="https://img.shields.io/badge/MSc_CompSci-8B5CF6?style=flat-square" /> -->
     </td>
     <td valign="top">
-      Fully funded by the LPDP scholarship.<br><br>
-      Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial College London.
+      Fully funded by the LPDP scholarship. Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial College London.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <b>Bachelor's Degree</b><br>
-      Institut Teknologi Bandung<br><br>
-      <img src="https://img.shields.io/badge/BSc_EarthSci-0EA5E9?style=flat-square" />
+      <b>Bachelor's Degree, EarthSci</b><br>
+      Institut Teknologi Bandung<br>
+      &thinsp;
+      <!-- <img src="https://img.shields.io/badge/BSc_EarthSci-0EA5E9?style=flat-square" /> -->
     </td>
     <td valign="top">
       Research in geospatial and planetary data modelling under LAPAN (Indonesia's National Aeronautics & Space Agency).
@@ -222,43 +223,43 @@ A collection of my AI/ML, data science, software development, and personal exper
   <tr>
     <td valign="top" width="50%">
       <br>
-      <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br>
       <b>Computational Astrophysics Research</b>
-      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center and Imperial College London.</p>
+      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center and Imperial College London.</p>&thinsp;
     </td>
     <td valign="top" width="50%">
       <br>
-      <img src="https://img.shields.io/badge/SCHOLARSHIP-F59E0B?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/SCHOLARSHIP-F59E0B?style=flat-square" /><br>
       <b>LPDP Scholarship Awardee</b>
-      <p>Received a fully funded postgraduate scholarship from the Indonesian government to pursue an MSc CompSci at Imperial College London.</p>
+      <p>Received a fully funded postgraduate scholarship from the Indonesian government to pursue an MSc CompSci at Imperial College London.</p>&thinsp;
     </td>
   </tr>
   <tr>
     <td valign="top">
       <br>
-      <img src="https://img.shields.io/badge/PUBLICATION-14B8A6?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/PUBLICATION-14B8A6?style=flat-square" /><br>
       <b>Published Researcher</b>
-      <p>Published research on graph neural networks (GNNs) for fintech transactional modelling and fraud detection.</p>
+      <p>Published research on graph neural networks (GNNs) for fintech transactional modelling and fraud detection.</p>&thinsp;
     </td>
     <td valign="top">
       <br>
-      <img src="https://img.shields.io/badge/AWARD-EC4899?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/AWARD-EC4899?style=flat-square" /><br>
       <b>ACFE Best Paper Award 2024</b>
-      <p>Recognised for research in fraud-related analytics.</p>
+      <p>Recognised for research in fraud-related analytics.</p>&thinsp;
     </td>
   </tr>
   <tr>
     <td valign="top">
       <br>
-      <img src="https://img.shields.io/badge/COMPETITION-0EA5E9?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/COMPETITION-0EA5E9?style=flat-square" /><br>
       <b>Bank Indonesia FEKDI Semifinalist</b>
-      <p>Reached the semifinal stage of Bank Indonesia's FEKDI competition.</p>
+      <p>Reached the semifinal stage of Bank Indonesia's FEKDI competition.</p>&thinsp;
     </td>
     <td valign="top">
       <br>
-      <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br><br>
+      <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br>
       <b>Geospatial & Planetary Research</b>
-      <p>Conducted geospatial and planetary data modelling research under LAPAN (Indonesia's National Aeronautics & Space Agency).</p>
+      <p>Conducted geospatial and planetary data modelling research under LAPAN (Indonesia's National Aeronautics & Space Agency).</p>&thinsp;
     </td>
   </tr>
 </table>
@@ -309,7 +310,7 @@ Currently open to new opportunities with companies worldwide, provided that the 
 | **Target roles** | Senior AI/ML Engineer · Senior Data Scientist |
 | **Employment type** | Full-time · Part-time · Contract · Freelance |
 | **Work arrangement** | Fully remote from Indonesia |
-| **Regions** | Worldwide — UK, US, Europe, APAC & beyond |
+| **Regions** | Worldwide (UK, US, Europe, APAC) |
 | **Time zones** | Flexible across international schedules |
 
 <p align="left">
