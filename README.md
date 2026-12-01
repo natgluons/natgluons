@@ -7,12 +7,11 @@
 
 <br>
 
+
+<a href="mailto:kristynatasha011@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/kristynatasha/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://wa.me/6287886583513"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://www.instagram.com/natgluons/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:kristynatasha011@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://natgluons.github.io/portfolio/"><img src="https://img.shields.io/badge/Web_Portfolio-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
-
 </div>
 
 ---
@@ -38,13 +37,9 @@ I also enjoy experimenting with game development, electronics, 3D modelling, and
 
 ## 🕹️ Project Gallery
 
-A collection of my AI/ML, data science, software development, and personal experimental projects.
-
-<div align="center">
-
 <a href="https://natgluons.github.io/portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_WEB_PORTFOLIO-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-</div>
+A collection of my AI/ML, data science, software development, and personal experimental projects.
 
 <br>
 
@@ -189,12 +184,13 @@ A collection of my AI/ML, data science, software development, and personal exper
 
 ---
 
+
 ## 🎓 Education
 
 <table>
   <tr>
-    <th align="left">Education</th>
-    <th align="left">Details</th>
+    <th align="left" width="30%">Education</th>
+    <th align="left" width="70%">Details</th>
   </tr>
   <tr>
     <td valign="top">
@@ -203,19 +199,18 @@ A collection of my AI/ML, data science, software development, and personal exper
       <img src="https://img.shields.io/badge/MSc_CompSci-8B5CF6?style=flat-square" />
     </td>
     <td valign="top">
-      <b>MSc CompSci</b><br><br>
       Fully funded by the LPDP scholarship.<br><br>
-      Research in geospatial and planetary data modelling under the supervision of researchers from NASA Ames Research Center and Imperial College London.
+      Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial College London.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>Bachelor's Degree</b><br>
       Institut Teknologi Bandung<br><br>
-      <img src="https://img.shields.io/badge/Undergraduate-0EA5E9?style=flat-square" />
+      <img src="https://img.shields.io/badge/BSc_EarthSci-0EA5E9?style=flat-square" />
     </td>
     <td valign="top">
-      Bachelor's degree from Institut Teknologi Bandung, Indonesia.
+      Research in geospatial and planetary data modelling under LAPAN (Indonesia's National Aeronautics & Space Agency).
     </td>
   </tr>
 </table>
@@ -227,33 +222,44 @@ A collection of my AI/ML, data science, software development, and personal exper
 <table>
   <tr>
     <td valign="top" width="50%">
+      <br>
       <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br><br>
-      <b>Planetary Research</b>
-      <p>Conducted planetary and asteroid data modelling research under the supervision of NASA Ames Research Center and an Imperial Fellow.</p>
+      <b>Computational Astrophysics Research</b>
+      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center and Imperial College London.</p>
     </td>
     <td valign="top" width="50%">
+      <br>
       <img src="https://img.shields.io/badge/SCHOLARSHIP-F59E0B?style=flat-square" /><br><br>
       <b>LPDP Scholarship Awardee</b>
-      <p>Received a fully funded postgraduate scholarship from the Indonesian government to pursue an MSc at Imperial College London.</p>
+      <p>Received a fully funded postgraduate scholarship from the Indonesian government to pursue an MSc CompSci at Imperial College London.</p>
     </td>
   </tr>
   <tr>
     <td valign="top">
+      <br>
       <img src="https://img.shields.io/badge/PUBLICATION-14B8A6?style=flat-square" /><br><br>
       <b>Published Researcher</b>
       <p>Published research on graph neural networks (GNNs) for fintech transactional modelling and fraud detection.</p>
     </td>
     <td valign="top">
+      <br>
       <img src="https://img.shields.io/badge/AWARD-EC4899?style=flat-square" /><br><br>
       <b>ACFE Best Paper Award 2024</b>
       <p>Recognised for research in fraud-related analytics.</p>
     </td>
   </tr>
   <tr>
-    <td valign="top" colspan="2">
+    <td valign="top">
+      <br>
       <img src="https://img.shields.io/badge/COMPETITION-0EA5E9?style=flat-square" /><br><br>
       <b>Bank Indonesia FEKDI Semifinalist</b>
       <p>Reached the semifinal stage of Bank Indonesia's FEKDI competition.</p>
+    </td>
+    <td valign="top">
+      <br>
+      <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br><br>
+      <b>Geospatial & Planetary Research</b>
+      <p>Conducted geospatial and planetary data modelling research under LAPAN (Indonesia's National Aeronautics & Space Agency).</p>
     </td>
   </tr>
 </table>
@@ -264,7 +270,15 @@ A collection of my AI/ML, data science, software development, and personal exper
 
 Some of my hyperfixations outside of professional AI/ML and data science work:
 
-<div align="center">
+- Electronics and hardware prototyping with Arduino & Raspberry Pi
+- Mini game development and prototyping in Godot
+- 3D modelling and designing things in Fusion 360
+- Building experimental web applications
+- Combining AI, simulation, and gaming for fun
+
+<br>
+
+<div align="left">
 
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
@@ -275,17 +289,11 @@ Some of my hyperfixations outside of professional AI/ML and data science work:
 
 </div>
 
-- Electronics and hardware prototyping with Arduino & Raspberry Pi
-- Mini game development and prototyping in Godot
-- 3D modelling and designing things in Fusion 360
-- Building experimental web applications
-- Combining AI, simulation, and gaming for fun
-
 ---
 
 ## 💼 Career Opportunities
 
-<div align="center">
+<div align="left">
 
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-2EA043?style=flat-square" />
 <img src="https://img.shields.io/badge/LOCATION-INDONESIA-8B5CF6?style=flat-square" />
@@ -305,15 +313,10 @@ Currently open to new opportunities with companies worldwide, provided that the 
 | **Regions** | Worldwide — UK, US, Europe, APAC & beyond |
 | **Time zones** | Flexible across international schedules |
 
-<div align="center">
-
-<b>DM me on LinkedIn:</b>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/kristynatasha/"><img src="https://img.shields.io/badge/LinkedIn-Kristy_Natasha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-</div>
+<p align="left">
+  <b>DM me on LinkedIn:</b>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kristynatasha/"><img align="center" src="https://img.shields.io/badge/LinkedIn-Kristy_Natasha-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 ---
 
