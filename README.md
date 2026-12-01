@@ -200,7 +200,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <!-- <img src="https://img.shields.io/badge/MSc_CompSci-8B5CF6?style=flat-square" /> -->
     </td>
     <td valign="top">
-      Fully funded by the LPDP scholarship. Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial College London.
+      Fully funded by the LPDP scholarship. Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial ESE.
     </td>
   </tr>
   <tr>
