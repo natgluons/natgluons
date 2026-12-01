@@ -17,7 +17,8 @@
 
 ## 👤 My Profile
 
-<img align="right" src="https://github.com/user-attachments/assets/58e2e115-7597-4fcc-85a0-8bf1d440b26a" width="150" alt="Nath's profile picture" />
+<img align="right" src="https://github.com/user-attachments/assets/5b548c58-7f20-4995-a689-e2fdf6b17049" width="150" alt="Nath's profile picture" />
+
 
 ```yaml
 Full Name: Kristy Natasha Yohanes
