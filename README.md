@@ -17,13 +17,9 @@
 
 ---
 
-## 🪪 My Profile
+## My Profile
 
 <img align="right" src="https://github.com/natgluons.png" width="150" alt="Nath's profile picture" />
-
-I'm an **AI/ML Engineer and Data Scientist** with experience in machine learning systems, generative AI, fraud analytics, and scientific computing.
-
-Outside of work, I enjoy experimenting with game development, electronics, 3D modelling, and combining AI with simulations and interactive applications.
 
 ```yaml
 name: Kristy Natasha Yohanes (Nath)
@@ -34,50 +30,9 @@ work_arrangement: Fully Remote
 interests: AI, Game Dev, Simulation & Technology
 ```
 
-<br clear="all">
+I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing.
 
----
-
-## 🌳 Skill Tree
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Artificial Intelligence</h3>
-      <img src="https://img.shields.io/badge/Machine_Learning-8B5CF6?style=flat-square" />
-      <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square" />
-      <img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square" />
-      <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" />
-      <img src="https://img.shields.io/badge/GNN-8B5CF6?style=flat-square" />
-      <p>Machine learning systems, generative AI, recommendation systems, and graph neural networks.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Data Science & Analytics</h3>
-      <img src="https://img.shields.io/badge/Analytics-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/Fraud_Detection-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/AML-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/Risk-0EA5E9?style=flat-square" />
-      <p>Data modelling, fintech analytics, fraud detection, risk, governance, and anti-money laundering.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Scientific Computing</h3>
-      <img src="https://img.shields.io/badge/Geospatial-14B8A6?style=flat-square" />
-      <img src="https://img.shields.io/badge/Planetary_Science-14B8A6?style=flat-square" />
-      <img src="https://img.shields.io/badge/Simulation-14B8A6?style=flat-square" />
-      <p>Geospatial and planetary data modelling, computational research, and scientific simulations.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Technology & Development</h3>
-      <img src="https://img.shields.io/badge/Web_Apps-F59E0B?style=flat-square" />
-      <img src="https://img.shields.io/badge/IoT-F59E0B?style=flat-square" />
-      <img src="https://img.shields.io/badge/Game_Dev-F59E0B?style=flat-square" />
-      <img src="https://img.shields.io/badge/3D_Modelling-F59E0B?style=flat-square" />
-      <p>Personal interests in application development, hardware prototyping, mini games, and interactive experiences.</p>
-    </td>
-  </tr>
-</table>
+I also enjoy experimenting with game development, electronics, 3D modelling, and combining AI with simulations and interactive applications.
 
 ---
 
@@ -184,6 +139,50 @@ A collection of my AI/ML, data science, software development, and personal exper
         <b>Sales Forecasting</b>
       </a><br><br>
       <img src="https://img.shields.io/badge/DATA_SCIENCE-14B8A6?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+---
+
+
+## 🌳 Skill Tree
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Artificial Intelligence</h3>
+      <img src="https://img.shields.io/badge/Machine_Learning-8B5CF6?style=flat-square" />
+      <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square" />
+      <img src="https://img.shields.io/badge/NLP-8B5CF6?style=flat-square" />
+      <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" />
+      <img src="https://img.shields.io/badge/GNN-8B5CF6?style=flat-square" />
+      <p>Machine learning systems, generative AI, recommendation systems, and graph neural networks.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Data Science & Analytics</h3>
+      <img src="https://img.shields.io/badge/Analytics-0EA5E9?style=flat-square" />
+      <img src="https://img.shields.io/badge/Fraud_Detection-0EA5E9?style=flat-square" />
+      <img src="https://img.shields.io/badge/AML-0EA5E9?style=flat-square" />
+      <img src="https://img.shields.io/badge/Risk-0EA5E9?style=flat-square" />
+      <p>Data modelling, fintech analytics, fraud detection, risk, governance, and anti-money laundering.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Scientific Computing</h3>
+      <img src="https://img.shields.io/badge/Geospatial-14B8A6?style=flat-square" />
+      <img src="https://img.shields.io/badge/Planetary_Science-14B8A6?style=flat-square" />
+      <img src="https://img.shields.io/badge/Simulation-14B8A6?style=flat-square" />
+      <p>Geospatial and planetary data modelling, computational research, and scientific simulations.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Technology & Development</h3>
+      <img src="https://img.shields.io/badge/Web_Apps-F59E0B?style=flat-square" />
+      <img src="https://img.shields.io/badge/IoT-F59E0B?style=flat-square" />
+      <img src="https://img.shields.io/badge/Game_Dev-F59E0B?style=flat-square" />
+      <img src="https://img.shields.io/badge/3D_Modelling-F59E0B?style=flat-square" />
+      <p>Personal interests in application development, hardware prototyping, mini games, and interactive experiences.</p>
     </td>
   </tr>
 </table>
