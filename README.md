@@ -22,16 +22,16 @@
 
 ```yaml
 Full Name: Kristy Natasha Yohanes
-Profession: AI/ML Engineer & Data Scientist
+Profession: AI/ML Engineer
 Education: MSc CompSci, Imperial College London
 Base Location: Indonesia
 Work Preference: Fully Remote
 Interests: AI, Game Dev, Simulation & Technology
 ```
 
-I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing.
+I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing. 
 
-I also enjoy experimenting with game development, electronics, 3D modelling, and combining AI with simulations and interactive applications! :3
+I also enjoy experimenting with game development, web design, 3D modelling, AI simulations, and interactive applications! :3
 
 ---
 
@@ -39,7 +39,7 @@ I also enjoy experimenting with game development, electronics, 3D modelling, and
 
 <a href="https://natgluons.github.io/portfolio/"><img src="https://img.shields.io/badge/EXPLORE_MY_WEB_PORTFOLIO-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-A collection of my AI/ML, data science, software development, and personal experimental projects.
+A collection of my AI/ML, data science, software development, and personal experimental projects:
 
 <br>
 
@@ -200,7 +200,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <!-- <img src="https://img.shields.io/badge/MSc_CompSci-8B5CF6?style=flat-square" /> -->
     </td>
     <td valign="top">
-      Fully funded by the LPDP scholarship. Research in computational astrophysics under the supervision of researchers from NASA Ames Research Center and Imperial ESE.
+      Fully funded by the LPDP scholarship. Research in machine-learning engineering in collaboration with NASA Ames and Imperial ESE.
     </td>
   </tr>
   <tr>
@@ -226,7 +226,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <br>
       <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br>
       <b>Computational Astrophysics Research</b>
-      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center and Imperial College London.</p>&thinsp;
+      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center.</p>&thinsp;
     </td>
     <td valign="top" width="50%">
       <br>
@@ -269,7 +269,7 @@ A collection of my AI/ML, data science, software development, and personal exper
 
 ## 🎮 Interests & Side Projects
 
-Some of my hyperfixations outside of professional AI/ML and data science work:
+Some of my hyperfixations outside of my professional work:
 
 - Electronics and hardware prototyping with Arduino & Raspberry Pi
 - Mini game development and prototyping in Godot
