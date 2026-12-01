@@ -7,26 +7,25 @@
 
 <br>
 
-
 <a href="mailto:kristynatasha011@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/kristynatasha/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://wa.me/6287886583513"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://www.instagram.com/natgluons/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
 </div>
 
----
 
-## My Profile
+## 👤 My Profile
 
 <img align="right" src="https://github.com/natgluons.png" width="150" alt="Nath's profile picture" />
 
 ```yaml
-name: Kristy Natasha Yohanes (Nath)
-profession: AI/ML Engineer & Data Scientist
-education: MSc CompSci, Imperial College London
-location: Indonesia
-work_arrangement: Fully Remote
-interests: AI, Game Dev, Simulation & Technology
+Full Name: Kristy Natasha Yohanes
+Profession: AI/ML Engineer & Data Scientist
+Education: MSc CompSci, Imperial College London
+Location: Indonesia
+Preferred Work Arrangement: Fully Remote
+Interests: AI, Game Dev, Simulation & Technology
 ```
 
 I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing.
