@@ -226,7 +226,7 @@ A collection of my AI/ML, data science, software development, and personal exper
       <br>
       <img src="https://img.shields.io/badge/RESEARCH-8B5CF6?style=flat-square" /><br>
       <b>Computational Astrophysics Research</b>
-      <p>Conducted computational astrophysics research under the supervision of researchers from NASA Ames Research Center.</p>&thinsp;
+      <p>Conducted machine learning engineering research for asteroid disruption near Mars under the supervision of researchers from NASA Ames Research Center.</p>&thinsp;
     </td>
     <td valign="top" width="50%">
       <br>
