@@ -17,8 +17,9 @@
 
 ## 👤 My Profile
 
-<img align="right" src="https://github.com/user-attachments/assets/5b548c58-7f20-4995-a689-e2fdf6b17049" width="150" alt="Nath's profile picture" />
-
+<table>
+<tr>
+<td>
 
 ```yaml
 Full Name: Kristy Natasha Yohanes
@@ -28,6 +29,14 @@ Base Location: Indonesia
 Work Preference: Fully Remote
 Interests: AI, Game Dev, Simulation & Technology
 ```
+
+</td>
+<td align="center" valign="middle">
+<img src="https://github.com/user-attachments/assets/5b548c58-7f20-4995-a689-e2fdf6b17049" width="160" alt="Nath's profile picture" />
+</td>
+</tr>
+</table>
+
 
 I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing. 
 
