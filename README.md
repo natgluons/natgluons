@@ -43,7 +43,7 @@ Interests: AI, Game Dev, Simulation & Technology
 
 I have experience in machine learning systems, generative AI, and fraud analytics. I enjoy experimenting with game development, web design, 3D modelling, AI simulations, and interactive application.
 
-I also co-run a design studio with my husband called [Vowfable](https://vowfable.arpicato.com/), we offer digital wedding invitations and build custom enterprise/personal portfolio websites. 
+I also co-run a design studio called [Vowfable](https://vowfable.arpicato.com/) with my spouse, we offer digital wedding invitations and build custom enterprise/personal portfolio websites. 
 
 ---
 
