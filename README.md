@@ -30,17 +30,20 @@ Work Preference: Fully Remote
 Interests: AI, Game Dev, Simulation & Technology
 ```
 
+<!-- 
 </td>
 <td align="center" valign="middle">
 <img src="https://github.com/user-attachments/assets/5b548c58-7f20-4995-a689-e2fdf6b17049" width="160" alt="Nath's profile picture" />
 </td>
+-->
+
 </tr>
 </table>
 
 
-I have experience in machine learning systems, generative AI, fraud analytics, and scientific computing. 
+I have experience in machine learning systems, generative AI, and fraud analytics. I enjoy experimenting with game development, web design, 3D modelling, AI simulations, and interactive application.
 
-I also enjoy experimenting with game development, web design, 3D modelling, AI simulations, and interactive applications! :3
+I also co-run a design studio with my husband called [Vowfable](https://vowfable.arpicato.com/), we offer digital wedding invitations and build custom enterprise/personal portfolio websites. 
 
 ---
 
