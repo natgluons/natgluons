@@ -3,7 +3,7 @@
 
 # Hi, call me Nath!
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3500&pause=1500&color=C084FC&center=true&vCenter=true&width=500&lines=AI%2FML+Engineer;Data+Scientist;Machine+Learning+%26+GenAI" alt="AI/ML Engineer and Data Scientist" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3500&pause=1500&color=C084FC&center=true&vCenter=true&width=500&lines=AI%2FML+Engineer;LLM+Developer;AI+Software+Engineer;MLOps+%26+GenAI" alt="AI/ML Engineer" />
 
 <br>
 
@@ -27,7 +27,7 @@ Profession: AI/ML Engineer
 Education: MSc CompSci, Imperial College London
 Base Location: Indonesia
 Work Preference: Fully Remote
-Interests: AI, Game Dev, Simulation & Technology
+Interests: LLMs, NLP, GenAI, Game Dev
 ```
 
 <!-- 
@@ -322,7 +322,7 @@ Currently open to new opportunities with companies worldwide, provided that the 
 
 | | Preferences |
 | :--- | :--- |
-| **Target roles** | Senior AI/ML Engineer · Senior Data Scientist |
+| **Target roles** | Senior AI/ML Engineer · LLM Developer · AI Software Engineer |
 | **Employment type** | Full-time · Part-time · Contract · Freelance |
 | **Work arrangement** | Fully remote from Indonesia |
 | **Regions** | Worldwide (UK, US, Europe, APAC) |
