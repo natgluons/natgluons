@@ -43,9 +43,7 @@ Interests: LLMs, NLP, GenAI, Game Dev
 
 I have experience in machine learning systems, generative AI, and fraud analytics. I enjoy experimenting with game development, web design, 3D modelling, AI simulations, and interactive application.
 
-Btw, I co-run a design studio called [Vowfable](https://vowfable.arpicato.com/) with my spouse, we offer digital wedding invitations and build custom enterprise/personal portfolio websites.
-
-I also make a YouTube channel to explain about tech, papers, and AI development. You can watch the videos here: [@explainthispaper](https://www.youtube.com/@explainthispaper).
+Btw, I co-run a design studio called [Vowfable](https://vowfable.arpicato.com/) with my spouse, we offer digital wedding invitations and build custom enterprise/personal portfolio websites. I also run a Virtual Avatar YouTube channel explaining tech, papers, and AI developments: [@explainthispaper](https://www.youtube.com/@explainthispaper).
 
 ---
 
